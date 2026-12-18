@@ -1,3 +1,9 @@
+<p align="center"><img src="docs/site/logo.svg" width="90" alt="Blabber-Blender Pro project mark"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/Blabber-Blender-Pro/">Open the live project page →</a></strong></p>
+
+<p align="center"><img src="docs/site/preview.gif" width="800" alt="Recorded browser companion preview for Blabber-Blender Pro; no backend execution is implied"></p>
+
 <p align="center">
   <img src="./logo/blabber_blender__pro_logo.png" alt="Blabber-Blender Pro logo" width="180" />
 </p>
@@ -191,3 +197,7 @@ npm audit
 
 Blabber-Blender Pro is optimized for local reading workflows: paste, clean,
 chunk, listen, test voices, and move through dense material faster.
+
+## 🌐 GitHub Pages
+
+The [live project page](https://brianlukonsolo.github.io/Blabber-Blender-Pro/) publishes from **`main` → `/docs`**. Its browser companion is static; use the original application instructions for backend, model, database or compiler execution. Edit `docs/index.html` and `docs/site/` to update the site. The project logo and GIF above preview the browser page.
